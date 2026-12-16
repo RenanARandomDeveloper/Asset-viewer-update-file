@@ -3,7 +3,9 @@
     "latest": "1.0.1",
     "changes": [
       "Added support for MCreator 2026.2",
-      "Faster viewer loading"
+      "Added loading screen",
+      "Faster viewer loading",
+      "Dead code removed"
     ]
   }
 }
