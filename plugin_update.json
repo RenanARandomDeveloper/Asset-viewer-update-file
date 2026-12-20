@@ -1,11 +1,9 @@
 {
   "renan_asset_viewer_plugin": {
-    "latest": "1.0.1",
+    "latest": "1.0.2",
     "changes": [
-      "Added support for MCreator 2026.2",
-      "Added loading screen",
-      "Faster viewer loading",
-      "Dead code removed"
+      "Added support for MCreator 2026.1",
+      "Improved audio player"
     ]
   }
 }
